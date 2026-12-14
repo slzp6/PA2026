@@ -19,7 +19,7 @@ class Bird(Animal):
     """bird class"""
 
     def fly(self):
-        """bird files"""
+        """bird flies"""
         print("It flies.")
 
 
